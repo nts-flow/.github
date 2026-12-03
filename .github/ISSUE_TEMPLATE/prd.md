@@ -3,7 +3,6 @@ name: "📄 PRD (feature of website-onderdeel)"
 about: "Volledige PRD voor een nieuwe feature, pagina of website-onderdeel, zelfde opbouw als bij Fayora."
 title: "PRD-XXX — <Onderwerp>: <wat de klant of bezoeker er straks aan heeft>"
 labels: ["prd"]
-projects: ["nts-flow/1"]
 ---
 
 <!--

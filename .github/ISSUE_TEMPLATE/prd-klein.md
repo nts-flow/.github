@@ -3,7 +3,6 @@ name: "📝 PRD klein (fix of kleine wijziging)"
 about: "Korte PRD voor een kleine aanpassing of fout: probleem, scope en acceptatiecriteria."
 title: "PRD-XXX — <Onderwerp>: <wat er straks goed gaat>"
 labels: ["prd"]
-projects: ["nts-flow/1"]
 ---
 
 <!--
